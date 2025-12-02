@@ -1,0 +1,11 @@
+[project]
+name = "win-automation"
+version = "0.1.0"
+description = "Simple demo app for Windows automation with PySide6 and Pywinauto"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyside6>=6.10.1",
+    "pywinauto>=0.6.9",
+    "faker>=24.2.0",
+]
